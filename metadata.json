@@ -1,0 +1,6 @@
+{
+  "name": "Nhà Việt Xanh - Biệt Thự Tân Cổ Điển",
+  "description": "Chuyên thiết kế & thi công biệt thự tân cổ điển đẳng cấp, chuẩn gu thượng lưu. Giải pháp trọn gói, minh bạch và chất lượng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
